@@ -8,6 +8,6 @@
 // ============================================================
 </script>
 
-<template>
+<template> 
   <router-view />
 </template>
